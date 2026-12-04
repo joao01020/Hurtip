@@ -101,7 +101,7 @@ para iniciantes e maior controle para programadores experientes.
 - [x] Implementar validação e tratamento de erros.
 - [x] Verificar conflitos com funções declaradas pelo usuário.
 - [x] Criar testes automatizados.
-- [ ] Validar a implementação em Linux e Windows.
+- [x] Validar a implementação em Linux e Windows.
 - [x] Atualizar a documentação da linguagem.
 - [ ] Integrar à branch `main`.
 
@@ -169,8 +169,14 @@ compilação limpa em Linux, na configuração Debug.
 - Tempo total da regressão: 7,65 segundos.
 - Nenhuma falha identificada.
 
+### Validação multiplataforma
+
+- GitHub Actions — Linux: aprovado.
+- GitHub Actions — Windows: aprovado.
+- Commit validado: `9fee92a`.
+
 ### Pendências
 
-- Validação automatizada no Windows.
+
 - Revisão final da implementação.
 - Integração definitiva à branch principal.

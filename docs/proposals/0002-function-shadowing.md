@@ -115,7 +115,7 @@ A disponibilidade das funções declaradas continuará seguindo as regras atuais
 - [x] Chamadas recursivas preservam a resolução esperada.
 - [x] Funções inexistentes continuam gerando erro.
 - [x] Os 197 testes existentes na branch continuam passando.
-- [ ] Novos testes são executados no Linux e no Windows.
+- [x] Novos testes são executados no Linux e no Windows.
 - [x] A documentação da linguagem descreve a nova regra.
 
 ## 8. Fora do escopo
@@ -163,7 +163,13 @@ quando uma função personalizada recebe argumentos inválidos.
 - Testes complementares: `c202303`.
 - Regressão completa no Linux: 226 de 226 testes aprovados.
 
+### Validação multiplataforma
+
+- GitHub Actions — Linux: aprovado.
+- GitHub Actions — Windows: aprovado.
+- Commit validado: `9fee92a`.
+
 ### Pendências
 
-- Validação automatizada no Windows.
+
 - Integração definitiva à branch principal.
