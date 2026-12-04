@@ -3,56 +3,51 @@
 **Uma linguagem de programação experimental, simples e intuitiva, desenvolvida
 em C++.**
 
-A Hurtip é um projeto experimental de criação de uma linguagem de programação
-própria. Seu objetivo é explorar como uma linguagem pode tornar a programação
-mais acessível, reduzir a complexidade desnecessária e oferecer recursos para o
-desenvolvimento de aplicações, sistemas e dispositivos embarcados.
+A Hurtip é uma linguagem de programação de código aberto que busca tornar a
+programação mais acessível, reduzir a complexidade desnecessária e explorar
+novas possibilidades para o desenvolvimento de aplicações, sistemas e
+dispositivos embarcados.
 
-A proposta é construir uma linguagem com sintaxe clara e fácil de compreender,
-sem abandonar a possibilidade de evoluir para recursos mais avançados.
-
-Atualmente, a Hurtip possui um interpretador funcional desenvolvido em C++17,
-com Lexer, Parser, AST e Interpreter.
+Atualmente, possui um interpretador funcional desenvolvido em C++17, com Lexer,
+Parser, AST e Interpreter.
 
 ## Recursos
 
-A linguagem já oferece variáveis, expressões, operações matemáticas e lógicas,
-estruturas de controle como `if`, `while` e `for`, operador de incremento `++`,
-funções, recursividade, escopos, arrays, módulos com ambientes persistentes e
-bibliotecas nativas, incluindo `math` e `string`, para operações matemáticas e
-manipulação de texto. Também oferece entrada e saída interativa por meio
-das funções internas `read()`, `write()` e `view()`, além de permitir
-a sobreposição de funções internas por funções declaradas pelo usuário
-(Function Shadowing).
+- Variáveis, expressões e operadores.
+- Estruturas de controle.
+- Funções, recursividade e escopos.
+- Arrays.
+- Sistema de módulos e bibliotecas nativas.
+- Entrada e saída interativa.
+- Function Shadowing.
 
-Consulte [Recursos implementados](docs/features.md) para conhecer as
+Consulte os [recursos implementados](docs/features.md) para conhecer as
 funcionalidades disponíveis, suas limitações e os recursos ainda não
 implementados.
 
-## Exemplo
+## Exemplo de contribuição
 
-```hurtip
-create name = "Hurtip"
-create age = 24
+A biblioteca nativa `math` foi desenvolvida e aprimorada pelo colaborador
+[@J9OOOO](https://github.com/J9OOOO), expandindo os recursos matemáticos
+disponíveis na linguagem.
 
-function greet(person)
-{
-    view("Olá, " + person)
-}
+- [Biblioteca Math — Pull Request #8](https://github.com/Hurtip/Hurtip/pull/8)
 
-greet(name)
-view(age)
-```
+Tem alguma ideia de biblioteca, ferramenta ou funcionalidade? A Hurtip está
+aberta a novas ideias, experimentações e contribuições. Você também pode fazer
+parte desse desenvolvimento.
 
-### Programa interativo
+## Ecossistema
 
-    create name = read("Digite seu nome: ")
+Projetos experimentais que exploram novas possibilidades para a Hurtip:
 
-    write("Olá, ")
-    view(name)
+| Projeto                                    | Descrição                                                       |
+| ------------------------------------------ | --------------------------------------------------------------- |
+| [Vector](https://github.com/Hurtip/vector) | Biblioteca experimental para operações matemáticas com vetores. |
+| [Path](https://github.com/Hurtip/path)     | Projeto experimental desenvolvido na própria linguagem Hurtip.  |
 
-A função `read()` permite receber dados do usuário, enquanto `write()`
-e `view()` permitem controlar a saída no terminal.
+Novas bibliotecas, ferramentas e projetos são bem-vindos, dentro ou fora da
+organização Hurtip.
 
 ## Documentação
 
@@ -69,28 +64,32 @@ e `view()` permitem controlar a saída no terminal.
 
 ## Governança e colaboração
 
-A Hurtip possui um modelo estruturado de governança para organizar
-responsabilidades, contribuições e revisões técnicas.
+A Hurtip é desenvolvida de forma colaborativa. As contribuições são realizadas
+por Pull Requests e seguem os procedimentos definidos pelo projeto.
 
-As contribuições são realizadas por Pull Requests e seguem os procedimentos
-definidos nos documentos do projeto.
-
-- [Governança](GOVERNANCE.md) — estrutura de cargos, responsabilidades e
-  autoridade.
-- [Progressão de funções](docs/governance/ROLE-PROGRESSION.md) — critérios para
-  assumir novas responsabilidades.
-- [Política de revisão](docs/governance/REVIEW-POLICY.md) — procedimentos e
-  critérios para revisão de código.
+- [Governança](GOVERNANCE.md)
+- [Progressão de funções](docs/governance/ROLE-PROGRESSION.md)
+- [Política de revisão](docs/governance/REVIEW-POLICY.md)
 
 ## Tecnologias
 
 C++17, CMake, GCC/G++, CTest e Visual Studio Code.
 
-## Estado do projeto
+## Apoie o desenvolvimento
 
-A Hurtip está em desenvolvimento experimental. Sua sintaxe, funcionalidades e
-arquitetura podem evoluir ao longo do projeto.
+Se você gosta da Hurtip e deseja apoiar meu trabalho no desenvolvimento da
+linguagem, considere se tornar um patrocinador.
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/joao01020)
 
 ## Licença
 
 Distribuído sob a licença [MIT](LICENSE).
+
+Isso significa que você pode utilizar, estudar, modificar e distribuir o código,
+inclusive para fins comerciais, desde que preserve os avisos de direitos
+autorais e de licença.
+
+Sinta-se à vontade para explorar o código, criar suas próprias versões,
+desenvolver bibliotecas e contribuir com o projeto. Você não precisa ser um
+desenvolvedor experiente para participar.
